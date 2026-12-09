@@ -1,0 +1,15 @@
+{
+  "name": "tesafir-website",
+  "version": "1.0.0",
+  "description": "Tesafir – Morocco Tourism website",
+  "scripts": {
+    "dev": "echo 'Static HTML site - open index.html in browser'",
+    "build": "echo 'No build step required for static HTML'"
+  },
+  "keywords": ["morocco", "tourism", "dakhla"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
