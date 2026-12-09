@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tesafir – Morocco Tourism | Dakhla, Oases & Coasts</title>
+<style>
+  :root {
+    --sand: #f4e9d8;
+    --deep: #1a3a4a;
+    --accent: #c17f4a;
+    --ocean: #2a6f8f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: var(--sand); color: var(--deep); line-height: 1.6; }
+  header { background: var(--deep); color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 1.8rem; letter-spacing: 1px; }
+  nav a { color: white; margin-left: 1.5rem; text-decoration: none; }
+  .hero { background: linear-gradient(rgba(26,58,74,0.6), rgba(26,58,74,0.6)), url('https://kiteworldwide.com/kww-media/kitespots/main-dakhla-white-dune_1200x800.jpg') center/cover; height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h2 { font-size: 2.8rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.3rem; max-width: 700px; }
+  section { padding: 4rem 8%; }
+  h2 { text-align: center; margin-bottom: 2rem; color: var(--ocean); font-size: 2.2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+  .card img { width: 100%; height: 180px; object-fit: cover; }
+  .card-content { padding: 1.2rem; }
+  .card h3 { color: var(--accent); margin-bottom: 0.5rem; }
+  .packages { background: white; }
+  .package { margin-bottom: 1.5rem; padding: 1rem; border-left: 4px solid var(--accent); }
+  footer { background: var(--deep); color: white; text-align: center; padding: 2rem; }
+  .lang-switch { text-align: center; margin-bottom: 2rem; }
+  .lang-switch button { padding: 0.5rem 1rem; margin: 0 0.5rem; cursor: pointer; border: none; background: var(--ocean); color: white; border-radius: 4px; }
+  .fr { display: none; }
+  .show-fr .en { display: none; }
+  .show-fr .fr { display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TESAFIR</h1>
+  <nav>
+    <a href="#spots">Spots</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <h2 class="en">Discover Morocco Beyond the Crowds</h2>
+    <h2 class="fr">Découvrez le Maroc au-delà des foules</h2>
+    <p class="en">From Dakhla’s lagoon and dunes to quiet oases and wild Atlantic coasts — curated experiences for travelers and locals.</p>
+    <p class="fr">De la lagune et des dunes de Dakhla aux oasis paisibles et aux côtes atlantiques sauvages — des expériences sur mesure.</p>
+  </div>
+</div>
+
+<section id="spots">
+  <div class="lang-switch">
+    <button onclick="document.body.classList.remove('show-fr')">English</button>
+    <button onclick="document.body.classList.add('show-fr')">Français</button>
+  </div>
+  <h2 class="en">Signature Moroccan Spots</h2>
+  <h2 class="fr">Spots Incontournables au Maroc</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://kiteworldwide.com/kww-media/kitespots/main-dakhla-white-dune_1200x800.jpg" alt="Dakhla">
+      <div class="card-content">
+        <h3>Dakhla & The Far South</h3>
+        <p class="en">Lagoon & Dune Blanche: kite, wingfoil, birdwatching. Dragon Island, Sebkha Imlili thermal springs, Porto Rico Beach.</p>
+        <p class="fr">Lagune & Dune Blanche : kite, wingfoil, observation. Île du Dragon, Sebkha Imlili, source thermale Asma, Plage Porto Rico.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Oasis_de_Fint.jpg/800px-Oasis_de_Fint.jpg" alt="Oasis" onerror="this.src='https://picsum.photos/id/1015/800/500'">
+      <div class="card-content">
+        <h3 class="en">Oasis Escapes</h3>
+        <h3 class="fr">Escapades Oasis</h3>
+        <p class="en">Skoura Palm Grove & Kasbahs, Oasis de Fint — quiet palm valleys and earth architecture near Ouarzazate.</p>
+        <p class="fr">Palmeraie de Skoura & Kasbahs, Oasis de Fint — vallées de palmiers et architecture en terre près d’Ouarzazate.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Essaouira_beach.jpg/800px-Essaouira_beach.jpg" alt="Coast" onerror="this.src='https://picsum.photos/id/1016/800/500'">
+      <div class="card-content">
+        <h3 class="en">Coastal Routes</h3>
+        <h3 class="fr">Routes Côtières</h3>
+        <p class="en">Moulay Bouzerktoun, Souss-Massa, southern Atlantic cliffs — surf, nature reserves and scenic road trips.</p>
+        <p class="fr">Moulay Bouzerktoun, Souss-Massa, falaises atlantiques — surf, réserves naturelles et routes panoramiques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" class="packages">
+  <h2 class="en">Suggested Packages</h2>
+  <h2 class="fr">Packages Suggérés</h2>
+  <div class="package">
+    <h3 class="en">Dakhla + Desert Oasis Combo (7–9 Days)</h3>
+    <h3 class="fr">Combo Dakhla + Oasis du Désert (7–9 jours)</h3>
+    <p class="en">Lagoon, Imlili thermal springs + flight connection to Skoura or Fint for slow travel and kasbahs.</p>
+    <p class="fr">Lagune, sources thermales d’Imlili + vol vers Skoura ou Fint pour un voyage lent et les kasbahs.</p>
+  </div>
+  <div class="package">
+    <h3 class="en">Atlantic Coast & Surf/Nature Road Trip</h3>
+    <h3 class="fr">Road Trip Côte Atlantique & Surf/Nature</h3>
+    <p class="en">Dakhla’s wild beaches combined with Essaouira, Moulay Bouzerktoun or Souss-Massa.</p>
+    <p class="fr">Plages sauvages de Dakhla combinées à Essaouira, Moulay Bouzerktoun ou Souss-Massa.</p>
+  </div>
+  <div class="package">
+    <h3 class="en">Seasonal Domestic Getaways</h3>
+    <h3 class="fr">Escapades Saisonnières Domestiques</h3>
+    <p class="en">Mountain lakes and palm groves for cooler air when Dakhla residents want greenery.</p>
+    <p class="fr">Lacs de montagne et palmeraies pour un air plus frais quand les habitants de Dakhla veulent de la verdure.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="en">Request a Custom Itinerary</h2>
+  <h2 class="fr">Demander un Itinéraire Sur Mesure</h2>
+  <p style="text-align:center; max-width:600px; margin:0 auto;">
+    <span class="en">Contact us via WhatsApp or email to plan dates, group size and pricing for any of the spots or packages above.</span>
+    <span class="fr">Contactez-nous via WhatsApp ou email pour planifier les dates, la taille du groupe et les tarifs.</span>
+  </p>
+  <p style="text-align:center; margin-top:1.5rem;">
+    <a href="https://wa.me/212XXXXXXXXX" style="background:var(--accent); color:white; padding:0.8rem 1.5rem; text-decoration:none; border-radius:6px;">WhatsApp</a>
+  </p>
+</section>
+
+<footer>
+  <p>Tesafir – Curated Morocco Experiences | Dakhla • Oases • Coasts</p>
+  <p style="font-size:0.9rem; margin-top:0.5rem;">Based on your existing content for tesafir.com</p>
+</footer>
+
+<script>
+  // Simple language toggle already handled via CSS class
+</script>
+</body>
+</html>
